@@ -1,0 +1,148 @@
+/* =========================
+   STYLE GLOBAL
+========================= */
+
+/* Import d’une police élégante (optionnel) */
+@import url('https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;600&family=Montserrat:wght@300;500&display=swap');
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+/* =========================
+   BACKGROUND PAGE
+========================= */
+
+body {
+    font-family: 'Montserrat', sans-serif;
+
+    /* 🔁 REMPLACE CE LIEN PAR TON IMAGE BLANC DORÉ */
+    background-image: url("image/background.png");
+
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    min-height: 100vh;
+
+    color: #333;
+}
+
+/* =========================
+   NAVBAR
+========================= */
+
+.navbar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+
+    padding: 20px 60px;
+
+    /* Effet verre élégant */
+    background: rgba(255, 255, 255, 0.75);
+    backdrop-filter: blur(8px);
+
+    border-bottom: 1px solid rgba(212, 175, 55, 0.4); /* doré */
+}
+
+/* Logo */
+.logo {
+    font-family: 'Playfair Display', serif;
+    font-size: 26px;
+    font-weight: 600;
+    color: #b89b5e; /* doré doux */
+}
+
+/* Menu */
+.menu a {
+    margin-left: 30px;
+    text-decoration: none;
+    font-weight: 500;
+    color: #333;
+    transition: color 0.3s ease;
+}
+
+.menu a:hover {
+    color: #d4af37; /* doré */
+}
+
+/* =========================
+   CONTENU PRINCIPAL
+========================= */
+
+.container {
+    max-width: 900px;
+    margin: 120px auto;
+    padding: 60px;
+
+    background: rgba(255, 255, 255, 0.85);
+    border-radius: 15px;
+
+    box-shadow: 0 15px 40px rgba(0, 0, 0, 0.1);
+    text-align: center;
+}
+
+/* Titre */
+.container h1 {
+    font-family: 'Playfair Display', serif;
+    font-size: 42px;
+    margin-bottom: 20px;
+    color: #b89b5e;
+}
+
+/* Texte */
+.container p {
+    font-size: 18px;
+    line-height: 1.7;
+    color: #555;
+}
+.image {
+    width: 400px;       /* ⬅️ augmente cette valeur */
+    max-width: 100%;    /* reste responsive */
+    height: auto;
+
+    display: block;
+    margin: 30px auto;
+
+    border-radius: 15px;
+}
+.images-row {
+    display: flex;
+    justify-content: center; /* centre les images */
+    gap: 30px;               /* espace entre les images */
+    flex-wrap: wrap;         /* passe à la ligne sur petit écran */
+    margin: 40px 0;
+}
+
+.images-row img {
+    width: 250px;            /* taille des images */
+    height: auto;
+
+    border-radius: 15px;
+    box-shadow: 0 10px 25px rgba(0, 0, 0, 0.15);
+}
+.presentation-wrapper {
+    display: flex;
+    align-items: center;
+    gap: 40px;
+}
+
+/* Bloc texte */
+.presentation-text {
+    flex: 2;
+}
+
+/* Bloc vidéo */
+.presentation-media {
+    flex: 1;
+    text-align: center;
+}
+
+.presentation-media video {
+    width: 100%;
+    max-width: 280px;   /* taille de la vidéo */
+    border-radius: 15px;
+    box-shadow: 0 10px 25px rgba(0,0,0,0.15);
+}
